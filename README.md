@@ -1,6 +1,6 @@
 # NPS Preditivo — Tech Challenge Fase 1
 
-Trabalho da Fase 1 do MBA em AI Scientist (FIAP / POSTECH). O objetivo é entender, a partir de dados operacionais de um e-commerce, quais fatores impactam a satisfação do cliente medida pelo NPS, e construir um modelo capaz de antecipar essa nota antes da aplicação da pesquisa.
+Trabalho da Fase 1 da Pós-graduação em AI Scientist (FIAP / POSTECH). O objetivo é entender, a partir de dados operacionais de um e-commerce, quais fatores impactam a satisfação do cliente medida pelo NPS, e construir um modelo capaz de antecipar essa nota antes da aplicação da pesquisa.
 
 ## Problema
 
@@ -62,8 +62,8 @@ Pré-requisito: [uv](https://docs.astral.sh/uv/) instalado.
 
 ```bash
 # clonar o repo e entrar
-git clone git@github.com:guillecosme/fiap-ai-scientist-tech-challange-fase-01.git
-cd fiap-ai-scientist-tech-challange-fase-01
+git clone git@github.com:guillecosme/fiap-ai-scientist-tech-challenge-fase-01.git
+cd fiap-ai-scientist-tech-challenge-fase-01
 
 # instalar dependências e criar virtualenv
 uv sync
